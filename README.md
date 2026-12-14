@@ -8,7 +8,7 @@ I lead engineering teams building scalable telecom solutions while remaining han
 
 ## 🚀 About Me
 
-- 👨‍💼 Head of Telecom & Technology Engineering at SELISE
+- 👨‍💼 Head of Telecom & Technology, Engineering
 - 💎 Ruby on Rails Architect & Backend Engineer
 - ☁️ Designing scalable microservices & distributed systems
 - 🔐 Passionate about Identity, OAuth2, SSO & API Security
@@ -82,7 +82,7 @@ I lead engineering teams building scalable telecom solutions while remaining han
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/bhagawat-adhikari-104087117/
+- 💼 LinkedIn: https://www.linkedin.com/in/bhagawat/
 - 📧 Email: bhagawatadhikari94@gmail.com
 - 💻 Stack Overflow: https://stackoverflow.com/users/7688667/bhagawat
 
